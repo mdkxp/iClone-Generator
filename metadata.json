@@ -1,0 +1,5 @@
+{
+  "name": "iClone Generator",
+  "description": "A tool to analyze Apple device screenshots (iPhone, iPad, Mac, Watch) and generate synthetic high-fidelity clones with randomized data for OCR and recognition testing.",
+  "requestFramePermissions": []
+}
